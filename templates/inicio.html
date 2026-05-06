@@ -1,0 +1,65 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-11">
+        <div class="card p-5 bg-white border-0 shadow-sm">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <h1 class="display-5 text-primary fw-bold mb-2">SYSGEM</h1>
+                    <p class="lead text-muted mb-4">SISTEMA DE GESTÃO DE GRUPO DE ESTUDOS MUSICAIS</p>
+                    <p>UTILIZE O MENU LATERAL PARA NAVEGAR PELAS FUNCIONALIDADES DO SISTEMA.</p>
+                </div>
+                <div class="col-md-4 text-center d-none d-md-block">
+                    <i class="bi bi-music-note-list text-primary" style="font-size: 8rem; opacity: 0.2;"></i>
+                </div>
+            </div>
+
+            <div class="row mt-5 g-4">
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm p-4 text-center hover-card">
+                        <i class="bi bi-people fs-1 text-primary mb-3"></i>
+                        <h3 class="h5 fw-bold">ALUNOS</h3>
+                        <p class="small text-muted mb-4">GESTÃO DE CADASTROS</p>
+                        <a href="{{ url_for('alunos.list_alunos') }}" class="btn btn-outline-primary btn-sm mt-auto">ACESSAR</a>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm p-4 text-center hover-card">
+                        <i class="bi bi-person-badge fs-1 text-primary mb-3"></i>
+                        <h3 class="h5 fw-bold">INSTRUTORES</h3>
+                        <p class="small text-muted mb-4">GESTÃO DE PROFESSORES</p>
+                        <a href="{{ url_for('instrutores.list_instrutores') }}" class="btn btn-outline-primary btn-sm mt-auto">ACESSAR</a>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm p-4 text-center hover-card">
+                        <i class="bi bi-music-note-beamed fs-1 text-primary mb-3"></i>
+                        <h3 class="h5 fw-bold">INSTRUMENTOS</h3>
+                        <p class="small text-muted mb-4">CONTROLE DE CATEGORIAS</p>
+                        <a href="{{ url_for('instrumentos.list_instrumentos') }}" class="btn btn-outline-primary btn-sm mt-auto">ACESSAR</a>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm p-4 text-center hover-card">
+                        <i class="bi bi-calendar-check fs-1 text-primary mb-3"></i>
+                        <h3 class="h5 fw-bold">AULAS</h3>
+                        <p class="small text-muted mb-4">AGENDAMENTO E HISTÓRICO</p>
+                        <a href="{{ url_for('aulas.list_aulas') }}" class="btn btn-outline-primary btn-sm mt-auto">ACESSAR</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .hover-card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .hover-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.1) !important;
+    }
+</style>
+{% endblock %}
