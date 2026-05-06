@@ -17,7 +17,7 @@ def client(app):
 def test_inicio_route(client):
     response = client.get('/inicio')
     assert response.status_code == 200
-    assert b"SYSGEM" in response.data
+    assert b"SysGEM Cloud" in response.data
 
 def test_redirect_to_inicio(client):
     response = client.get('/')
